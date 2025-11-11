@@ -1,0 +1,19 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+
+.DS_Store
+Thumbs.db
+
+# Logs and local notes
+*.log
+app-notes.txt
+
+# others
+*.db
+*.sqlite3
+tests/__pycache__/
+*.pytest_cache/
+*.code-workspace

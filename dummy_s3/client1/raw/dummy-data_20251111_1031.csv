@@ -1,0 +1,10 @@
+member_id,first_name,last_name,dob,gender,phone,email,zip5,plan_id
+1001,John,Doe,1985-07-12,M,555-123-4567,jd@ex.com,94105,PLN100
+1002,Jane,Smith,1990-11-23,F,555-987-6543,js@ex.com,10001,PLN101
+1004,Mike,Scott,1992-05-17,M,555-222-3333,ms@ex.com,94107,PLN103
+1005,Singh,Arjun,1988-09-21,M,555-444-5555,sa@ex.com,10011,
+1006,Chai,Pandey,1978-09-22,M,545-444-5555,chai@ex.com,10021,PLN103
+1007,Linda,,1991-03-11,F,555-111-2222,li@ex.com,10005,PLN105
+1008,Tom,Brown,no_date_date,M,555-333-4444,tb@ex.com,94108,PLN106
+1011,Sam,Young,1993-09-25,M,invalid_phone,sam@ex.com,10009,PLN109
+1006,Coffee,Pandey,1978-09-12,X,,chai@ex.com,10021,PLN103
